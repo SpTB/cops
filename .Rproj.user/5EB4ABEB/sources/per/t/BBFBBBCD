@@ -1,0 +1,27 @@
+{
+    "id": "BBFBBBCD",
+    "path": "~/cops/functions/plot_func.R",
+    "project_path": "functions/plot_func.R",
+    "type": "r_source",
+    "hash": "891225670",
+    "contents": "",
+    "dirty": false,
+    "created": 1776884639503.0,
+    "source_on_save": false,
+    "relative_order": 3,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "32,0",
+        "scrollLine": "0"
+    },
+    "folds": "0|33|31|0|\n32|56|135|0|\n137|64|233|0|\n",
+    "lastKnownWriteTime": 1776896339,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1776896345406,
+    "read_only": false,
+    "read_only_alternatives": []
+}

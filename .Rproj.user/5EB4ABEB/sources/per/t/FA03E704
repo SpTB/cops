@@ -1,0 +1,27 @@
+{
+    "id": "FA03E704",
+    "path": "~/cops/functions/pivot_func.R",
+    "project_path": "functions/pivot_func.R",
+    "type": "r_source",
+    "hash": "70646338",
+    "contents": "",
+    "dirty": false,
+    "created": 1776887009517.0,
+    "source_on_save": false,
+    "relative_order": 4,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "32,34",
+        "scrollLine": "21"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1776887765,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1776887765464,
+    "read_only": false,
+    "read_only_alternatives": []
+}
